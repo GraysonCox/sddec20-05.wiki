@@ -6,7 +6,7 @@ The only exception to this description is with video streaming, in which case th
 
 # Component Breakdown
 
-![image](uploads/7216a04c46e909be6a9ada6fe3fc54b3/image.png)
+I had a diagram here.
 
 # Package Structure & Source Code Breakdown
 
